@@ -1,0 +1,19 @@
+customer_id,customer_name,segment,region,join_date,annual_spend,status
+101,Acme Corp,Premium,North America,2021-03-15,25000,Active
+102,Tech Solutions,Standard,Europe,2022-06-20,8500,Active
+103,Global Industries,Premium,Asia,2021-11-10,32000,Active
+104,Local Services,Basic,North America,2023-01-05,2000,Active
+105,Enterprise Systems,Premium,Europe,2021-02-28,45000,Active
+106,Small Business,Basic,North America,2023-05-12,1500,Inactive
+107,Innovation Labs,Standard,Asia,2022-09-18,12000,Active
+108,Regional Traders,Standard,Europe,2022-12-01,9500,Active
+109,Growth Partners,Premium,North America,2020-08-15,38000,Active
+110,Market Leaders,Premium,Asia,2021-07-22,42000,Active
+111,Development Inc,Standard,Europe,2023-02-14,7500,Active
+112,Startup Ventures,Basic,North America,2023-11-01,3000,Active
+113,Digital Pioneers,Premium,Asia,2021-05-30,36000,Active
+114,Business Solutions,Standard,Europe,2022-10-25,11000,Active
+115,Commerce Hub,Standard,North America,2022-04-18,10500,Active
+116,Enterprise Plus,Premium,Europe,2020-12-01,55000,Active
+117,Growth Accelerators,Premium,North America,2021-09-14,48000,Active
+118,Global Partners,Standard,Asia,2023-03-22,8000,Active

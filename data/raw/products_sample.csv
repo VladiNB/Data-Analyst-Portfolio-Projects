@@ -1,0 +1,15 @@
+product_id,product_name,category,unit_price,supplier,current_stock
+501,Laptop Pro,Electronics,1299.99,TechSupply Inc,45
+502,Enterprise Server,Electronics,3499.99,CloudTech Ltd,12
+503,Office Chair,Furniture,299.99,Furnish Co,120
+504,Monitor 4K,Electronics,699.99,DisplayTech,78
+505,Desk Lamp,Furniture,149.99,LightWorks,200
+506,Keyboard Mechanical,Electronics,249.99,PeripheralPro,90
+507,Software License,Software,1999.99,SoftVendor Inc,500
+508,Mouse Wireless,Electronics,79.99,PeripheralPro,340
+509,Project Management Tool,Software,2999.99,WorkflowSoft,1000
+510,Standing Desk,Furniture,899.99,Furnish Co,35
+511,USB Hub,Electronics,99.99,TechSupply Inc,250
+512,Data Analytics Suite,Software,4999.99,DataSoft Pro,750
+513,Monitor Stand,Furniture,199.99,Furnish Co,180
+514,Webcam 1080p,Electronics,299.99,CameraTech,156
